@@ -198,6 +198,14 @@ h1 {
   line-height: 1.4;
 }
 
+.ad-slot {
+  padding: 18px 0 6px;
+  text-align: center;
+  min-height: 0;
+}
+
+.ad-slot[hidden] { display: none; }
+
 .section { padding: 56px 0; }
 
 .section-muted { background: var(--bg-muted); }
