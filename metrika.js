@@ -11,11 +11,15 @@
   k.async = 1;
   k.src = r;
   a.parentNode.insertBefore(k, a);
-})(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js', 'ym');
+})(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=114900448', 'ym');
 
 ym(114900448, 'init', {
+  ssr: true,
+  webvisor: true,
   clickmap: true,
-  trackLinks: true,
+  ecommerce: 'dataLayer',
+  referrer: document.referrer,
+  url: location.href,
   accurateTrackBounce: true,
-  webvisor: true
+  trackLinks: true
 });
